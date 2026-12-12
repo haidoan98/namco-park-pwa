@@ -1,0 +1,20 @@
+
+{
+  "name": "Namco Park Assistant",
+  "short_name": "Namco Park",
+  "description": "Namco Parks Lottery Assistant",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f4fa",
+  "theme_color": "#172554",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
